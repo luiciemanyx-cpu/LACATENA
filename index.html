@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel La Catena — Midtown Manhattan, New York</title>
+  <meta name="description" content="Hotel La Catena — Contemporary 5-Star Luxury Hotel in Midtown Manhattan. 2026 Christmas Season Official Archive &amp; Virtual Stay." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="a11y.skip">본문으로 바로가기</a>
+
+  <!-- Sticky Modern Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand-mark" data-route="home" aria-label="Hotel La Catena Home">
+        <span class="brand-name">Hotel La Catena</span>
+        <span class="brand-sub">New York</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link" data-route="home" data-i18n="nav.home">Home</a>
+        <a href="#rooms" class="nav-link" data-route="rooms" data-i18n="nav.rooms">Rooms &amp; Suites</a>
+        <a href="#dining" class="nav-link" data-route="dining" data-i18n="nav.dining">Dining</a>
+        <a href="#people" class="nav-link" data-route="people" data-i18n="nav.people">Our People</a>
+        <a href="#mystay" class="nav-link" data-route="mystay" data-i18n="nav.mystay">My Stay</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-pill" role="group" aria-label="Language Switch">
+          <button type="button" class="lang-btn active" data-lang="ko" aria-pressed="true">KR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm header-reserve-btn" id="header-reserve-btn" data-i18n="nav.reserve">객실 예약</button>
+        <button type="button" class="hamburger-btn" id="hamburger-btn" aria-label="Menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#home" class="mobile-nav-link" data-route="home" data-i18n="nav.home">Home</a>
+        <a href="#rooms" class="mobile-nav-link" data-route="rooms" data-i18n="nav.rooms">Rooms &amp; Suites</a>
+        <a href="#dining" class="mobile-nav-link" data-route="dining" data-i18n="nav.dining">Dining</a>
+        <a href="#people" class="mobile-nav-link" data-route="people" data-i18n="nav.people">Our People</a>
+        <a href="#mystay" class="mobile-nav-link" data-route="mystay" data-i18n="nav.mystay">My Stay</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <button type="button" class="btn btn-primary btn-block" id="mobile-reserve-btn" data-i18n="nav.reserve">객실 예약</button>
+        <div class="mobile-lang-row">
+          <button type="button" class="lang-btn active" data-lang="ko">한국어 (KR)</button>
+          <button type="button" class="lang-btn" data-lang="en">English (EN)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content" tabindex="-1"></main>
+
+  <!-- Modern Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="./images/Logo.webp" alt="Hotel La Catena Logo" class="footer-logo" loading="lazy" onerror="this.style.display='none'" />
+          <p class="footer-title">Hotel La Catena</p>
+          <p class="footer-meta" data-i18n="footer.location">Midtown Manhattan, New York, USA · 5-Star Luxury Hotel</p>
+          <p class="footer-meta" data-i18n="footer.specs">Est. 1920s · American Art Deco / Neo-Deco · 18 Floors · 200 Rooms</p>
+        </div>
+
+        <div>
+          <p class="footer-heading" data-i18n="footer.sitemap">Explore</p>
+          <ul class="footer-links">
+            <li><a href="#home" data-route="home" data-i18n="nav.home">Home</a></li>
+            <li><a href="#rooms" data-route="rooms" data-i18n="nav.rooms">Rooms &amp; Suites</a></li>
+            <li><a href="#dining" data-route="dining" data-i18n="nav.dining">Dining</a></li>
+            <li><a href="#people" data-route="people" data-i18n="nav.people">Our People</a></li>
+            <li><a href="#mystay" data-route="mystay" data-i18n="nav.mystay">My Stay</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-heading" data-i18n="footer.noticeTitle">Fictional &amp; Privacy Notice</p>
+          <p class="footer-notice" data-i18n="footer.fictionalNotice"></p>
+          <p class="footer-notice" data-i18n="footer.privacyNotice"></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Hotel La Catena — Christmas Season Fictional Archive</span>
+        <span data-i18n="footer.localOnly">No Backend · Browser Local Storage Only</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox / Detail Modal -->
+  <div class="modal-backdrop" id="global-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-panel" id="global-modal-panel">
+      <button type="button" class="modal-close" id="global-modal-close" aria-label="Close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div id="global-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
