@@ -596,7 +596,7 @@ const HOTEL_DATA = {
       name: { ko: '블루 노트 (Blue Note)', en: 'Blue Note' },
       category: { ko: 'B1 · 재즈 클럽', en: 'B1 · Jazz Club' },
       hours: '20:00 — 01:00',
-      image: './images/Bluenote.webp',
+      image: './images/BlueNote.webp',
       summary: {
         ko: '매일 밤 뉴욕의 실력파 연주자들이 라이브 무대를 채우는 호텔 전용 재즈 클럽입니다.',
         en: 'An intimate live jazz club inside the hotel where New York’s finest ensembles perform nightly.'
